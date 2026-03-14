@@ -1,0 +1,7 @@
+127.0.0.1 - - [31/Dec/2025:10:10:44 +0530] "GET / HTTP/1.1" 404 752
+127.0.0.1 - - [31/Dec/2025:10:10:47 +0530] "GET /005_hibernateannotations/ HTTP/1.1" 200 597
+127.0.0.1 - - [31/Dec/2025:10:11:21 +0530] "POST /005_hibernateannotations/InsertServlet HTTP/1.1" 200 623
+127.0.0.1 - - [31/Dec/2025:10:16:46 +0530] "GET / HTTP/1.1" 404 752
+127.0.0.1 - - [31/Dec/2025:10:16:48 +0530] "GET /005_hibernateannotations/ HTTP/1.1" 200 597
+127.0.0.1 - - [31/Dec/2025:10:17:19 +0530] "POST /005_hibernateannotations/InsertServlet HTTP/1.1" 200 623
+127.0.0.1 - - [31/Dec/2025:10:20:13 +0530] "POST /005_hibernateannotations/InsertServlet HTTP/1.1" 200 623
